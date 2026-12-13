@@ -38,6 +38,7 @@ export function AppShell({
         addressStreet={settings?.addressStreet || ""}
         addressPostalCode={settings?.addressPostalCode || ""}
         addressCity={settings?.addressCity || ""}
+        instagramUrl={settings?.socialLinks?.instagram || ""}
       />
     </div>
   );
