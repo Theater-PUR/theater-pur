@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Theater, Mail, MapPin, Phone } from "lucide-react";
+import { Theater, Instagram, Mail, MapPin, Phone } from "lucide-react";
 
 export interface FooterProps {
   brandName?: string;
@@ -12,6 +12,7 @@ export interface FooterProps {
   addressStreet?: string;
   addressPostalCode?: string;
   addressCity?: string;
+  instagramUrl?: string;
 }
 
 export function Footer({
@@ -25,6 +26,7 @@ export function Footer({
   addressStreet,
   addressPostalCode,
   addressCity,
+  instagramUrl,
 }: FooterProps) {
   return (
     <footer className="bg-stage border-t border-border/30">
@@ -109,6 +111,22 @@ export function Footer({
                     className="hover:text-primary transition-colors"
                   >
                     {contactEmail}
+                  </a>
+                </li>
+              )}
+              {instagramUrl && (
+                <li className="flex items-center gap-3 text-sm text-muted-foreground">
+                  <Instagram
+                    className="w-4 h-4 text-primary flex-shrink-0"
+                    aria-hidden="true"
+                  />
+                  <a
+                    href={instagramUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-primary transition-colors"
+                  >
+                    Instagram
                   </a>
                 </li>
               )}
